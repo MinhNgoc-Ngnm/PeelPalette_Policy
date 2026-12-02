@@ -1,9 +1,10 @@
 export type Lang = 'en' | 'vi'
 
-/** Thông tin chung của trang. Điền `contactEmail` khi có email hỗ trợ; để trống thì chỉ hiện liên kết GitHub. */
+/** Thông tin chung của trang: tên app, liên hệ hỗ trợ và ngày cập nhật. */
 export const CONFIG = {
   appName: 'PeelPalette',
-  contactEmail: '',
+  contactEmail: 'cindypittman597304@gmail.com',
+  contactPhone: '+84385514788',
   issuesUrl: 'https://github.com/MinhNgoc-Ngnm/PeelPalette_Policy/issues',
   lastUpdated: '2026-12-02',
 }
@@ -160,7 +161,7 @@ const en: Content = {
     {
       id: 'contact',
       title: 'Contact us',
-      paragraphs: ['If you have questions about this policy or the app, reach us here:'],
+      paragraphs: ['If you have questions about this policy or the app, email or call us:'],
     },
   ],
 }
@@ -290,7 +291,7 @@ const vi: Content = {
     {
       id: 'contact',
       title: 'Liên hệ',
-      paragraphs: ['Nếu có câu hỏi về chính sách này hoặc về ứng dụng, hãy liên hệ:'],
+      paragraphs: ['Nếu có câu hỏi về chính sách này hoặc về ứng dụng, hãy gửi email hoặc gọi:'],
     },
   ],
 }

@@ -106,7 +106,7 @@ const en: Partial<Content> = {
     {
       id: 'contact',
       title: 'Contact us',
-      paragraphs: ['If you have questions about these Terms, reach us here:'],
+      paragraphs: ['If you have questions about these Terms, email or call us:'],
     },
   ],
 }
@@ -217,7 +217,7 @@ const vi: Partial<Content> = {
     {
       id: 'contact',
       title: 'Liên hệ',
-      paragraphs: ['Nếu có câu hỏi về Điều khoản này, hãy liên hệ:'],
+      paragraphs: ['Nếu có câu hỏi về Điều khoản này, hãy gửi email hoặc gọi:'],
     },
   ],
 }
